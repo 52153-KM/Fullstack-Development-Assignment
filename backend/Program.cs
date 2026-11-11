@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
 var MyAllowSpecificOrigins = "_myAllowSpecificOrigins";
@@ -17,7 +18,7 @@ var app = builder.Build();
 app.MapGet("/accounts", async (AccountsDb db) =>
     await db.Accounts.ToListAsync());
 
-app.MapPost("/accounts", async (Account account, AccountsDb db) =>
+app.MapPost("/accounts", async ([FromBody] Account account, AccountsDb db) =>
 {
     db.Accounts.Add(account);
     await db.SaveChangesAsync();
