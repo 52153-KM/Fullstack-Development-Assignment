@@ -1,17 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\web\\Documents\\GitHub\\Fullstack-Development-Assignment\\backend\\",
+  "WorkspaceRootPath": "C:\\Users\\web\\Desktop\\Btech-client-side\\Fullstack-Development-Assignment\\backend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5ADA2BB6-BD8A-FBBA-631C-E748BB1D8E69}|backend.csproj|c:\\users\\web\\documents\\github\\fullstack-development-assignment\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5ADA2BB6-BD8A-FBBA-631C-E748BB1D8E69}|backend.csproj|c:\\users\\web\\desktop\\btech-client-side\\fullstack-development-assignment\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5ADA2BB6-BD8A-FBBA-631C-E748BB1D8E69}|backend.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5ADA2BB6-BD8A-FBBA-631C-E748BB1D8E69}|backend.csproj|c:\\users\\web\\documents\\github\\fullstack-development-assignment\\backend\\accountsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5ADA2BB6-BD8A-FBBA-631C-E748BB1D8E69}|backend.csproj|c:\\users\\web\\desktop\\btech-client-side\\fullstack-development-assignment\\backend\\accountsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5ADA2BB6-BD8A-FBBA-631C-E748BB1D8E69}|backend.csproj|solutionrelative:accountsdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5ADA2BB6-BD8A-FBBA-631C-E748BB1D8E69}|backend.csproj|c:\\users\\web\\documents\\github\\fullstack-development-assignment\\backend\\accounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5ADA2BB6-BD8A-FBBA-631C-E748BB1D8E69}|backend.csproj|c:\\users\\web\\desktop\\btech-client-side\\fullstack-development-assignment\\backend\\accounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5ADA2BB6-BD8A-FBBA-631C-E748BB1D8E69}|backend.csproj|solutionrelative:accounts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -28,24 +28,23 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "AccountsDb.cs",
-              "DocumentMoniker": "C:\\Users\\web\\Documents\\GitHub\\Fullstack-Development-Assignment\\backend\\AccountsDb.cs",
+              "DocumentMoniker": "C:\\Users\\web\\Desktop\\Btech-client-side\\Fullstack-Development-Assignment\\backend\\AccountsDb.cs",
               "RelativeDocumentMoniker": "AccountsDb.cs",
-              "ToolTip": "C:\\Users\\web\\Documents\\GitHub\\Fullstack-Development-Assignment\\backend\\AccountsDb.cs",
+              "ToolTip": "C:\\Users\\web\\Desktop\\Btech-client-side\\Fullstack-Development-Assignment\\backend\\AccountsDb.cs",
               "RelativeToolTip": "AccountsDb.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-08T22:48:59.975Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-08T22:48:59.975Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\web\\Documents\\GitHub\\Fullstack-Development-Assignment\\backend\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\web\\Desktop\\Btech-client-side\\Fullstack-Development-Assignment\\backend\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\web\\Documents\\GitHub\\Fullstack-Development-Assignment\\backend\\Program.cs",
+              "ToolTip": "C:\\Users\\web\\Desktop\\Btech-client-side\\Fullstack-Development-Assignment\\backend\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-07T03:56:18.101Z",
               "EditorCaption": ""
@@ -54,9 +53,9 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Accounts.cs",
-              "DocumentMoniker": "C:\\Users\\web\\Documents\\GitHub\\Fullstack-Development-Assignment\\backend\\Accounts.cs",
+              "DocumentMoniker": "C:\\Users\\web\\Desktop\\Btech-client-side\\Fullstack-Development-Assignment\\backend\\Accounts.cs",
               "RelativeDocumentMoniker": "Accounts.cs",
-              "ToolTip": "C:\\Users\\web\\Documents\\GitHub\\Fullstack-Development-Assignment\\backend\\Accounts.cs",
+              "ToolTip": "C:\\Users\\web\\Desktop\\Btech-client-side\\Fullstack-Development-Assignment\\backend\\Accounts.cs",
               "RelativeToolTip": "Accounts.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
