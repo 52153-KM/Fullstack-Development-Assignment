@@ -108,3 +108,16 @@ C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\
 C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.csproj.Up2Date
 C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.genruntimeconfig.cache
 C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\ref\backend.dll
+C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.staticwebassets.runtime.json
+C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.runtimeconfig.dev.json
+C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\compressed\gkkko8qrx6-{0}-tchfgznwy8-tchfgznwy8.gz
+C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\compressed\x4xwq46rt5-{0}-oittaur0bl-oittaur0bl.gz
+C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\compressed\bwzjeu9t2p-{0}-v1vy2to33n-v1vy2to33n.gz
+C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\compressed\04oakwgypu-{0}-ysew0n4kjn-ysew0n4kjn.gz

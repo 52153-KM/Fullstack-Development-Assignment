@@ -30,21 +30,24 @@ form.addEventListener("submit", async (event) => {
 	const body = {
 		email: formData.get("Email"),
 		password: formData.get("Password"),
-	};
-	await fetch("https://localhost:7273/accounts", {
+	}
+
+	// 1. Send the POST request to check the account
+	const response = await fetch("https://localhost:7273/accounts", {
 		method: "POST",
 		headers: {
-			"Content-Type": "application/json",
+		"Content-Type": "application/json",
 		},
 		body: JSON.stringify(body),
 	});
 
-	async function run() {
-		const result = await checkAccountResult();
-		if (result) {
-			alert("This email matches a stored one");
-		}
-	}
+	// 2. Parse the JSON response from your server
+	const result = await response.json();
 
+	// 3. Check the result and trigger the alert
+	if (result) {
+		alert("This email matches a stored one");
+	}
+	
 	location.reload();
 });

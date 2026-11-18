@@ -30,16 +30,25 @@ app.MapPost("/accounts", async (Account account, AccountsDb db) =>
 
 app.MapPost("/accounts/compare-email", async (AccountCheckRequest request, AccountsDb db) =>
 {
-    var existingAccount = await db.Accounts.FirstOrDefaultAsync(a => a.Id == request.AccountId);
+    var existingAccount = await db.Accounts
+        .FirstOrDefaultAsync(a => a.Id == request.AccountId);
 
-    if (existingAccount == null)
+    if (existingAccount is null)
     {
-        return Results.NotFound();
+        return Results.NotFound("Account not found.");
     }
 
-    var emailMatches = string.Equals(existingAccount.Email, request.Email, StringComparison.OrdinalIgnoreCase);
+    var emailMatches = string.Equals(
+        existingAccount.Email?.Trim(),
+        request.Email?.Trim(),
+        StringComparison.OrdinalIgnoreCase);
 
-    return Results.BadRequest("This email matches a stored one");
+    if (emailMatches)
+    {
+        return Results.BadRequest("This email matches a stored one.");
+    }
+
+    return Results.Ok(new { IsAvailable = true });
 });
 
 
