@@ -5,7 +5,7 @@ for (let i = 0; i < accountsJson.length; i++) {
 	const { email, password } = account;
 }
 
-async function checkAccountResult() {
+/*async function checkAccountResult() {
 	try {
 		const response = await fetch("https://localhost:7273/accounts/compare-email");
 
@@ -21,7 +21,7 @@ async function checkAccountResult() {
 		console.error("Error fetching boolean:", error);
 		return false;
 	}
-}
+}*/
 
 const form = document.querySelector("form");
 form.addEventListener("submit", async (event) => {
@@ -32,7 +32,6 @@ form.addEventListener("submit", async (event) => {
 		password: formData.get("Password"),
 	}
 
-	// 1. Send the POST request to check the account
 	const response = await fetch("https://localhost:7273/accounts", {
 		method: "POST",
 		headers: {
@@ -40,14 +39,6 @@ form.addEventListener("submit", async (event) => {
 		},
 		body: JSON.stringify(body),
 	});
-
-	// 2. Parse the JSON response from your server
-	const result = await response.json();
-
-	// 3. Check the result and trigger the alert
-	if (result) {
-		alert("This email matches a stored one");
-	}
 	
 	location.reload();
 });
