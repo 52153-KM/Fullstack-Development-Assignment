@@ -22,13 +22,22 @@ app.MapGet("/accounts", async (AccountsDb db) =>
 
 app.MapPost("/accounts", async (Account account, AccountsDb db) =>
 {
-    db.Accounts.Add(account);
-    await db.SaveChangesAsync();
+    var existingAccount = await db.Accounts
+        .FirstOrDefaultAsync(a => a.Email == account.Email);
 
-    return Results.Created($"/accounts/{account.Id}", account);
+    if (existingAccount != null)
+    {
+        return Results.BadRequest("This email matches a stored one.");
+    }
+    else
+    {
+        db.Accounts.Add(account);
+        await db.SaveChangesAsync();
+        return Results.Created($"/accounts/{account.Id}", account);
+    }
 });
 
-app.MapPost("/accounts/compare-email", async (AccountCheckRequest request, AccountsDb db) =>
+/*app.MapPost("/accounts/compare-email", async (AccountCheckRequest request, AccountsDb db) =>
 {
     //var existingAccount = await db.Accounts
     //    .FirstOrDefaultAsync(a => a.Id == request.AccountId);
@@ -47,7 +56,7 @@ app.MapPost("/accounts/compare-email", async (AccountCheckRequest request, Accou
     }
 
     return Results.Ok(new { IsAvailable = true });
-});
+});*/
 
 
 
