@@ -5,24 +5,6 @@ for (let i = 0; i < accountsJson.length; i++) {
 	const { email, password } = account;
 }
 
-/*async function checkAccountResult() {
-	try {
-		const response = await fetch("https://localhost:7273/accounts/compare-email");
-
-		if (!response.ok) {
-			throw new Error(`HTTP error! Status: ${response.status}`);
-		}
-
-		const data = await response.json();
-		const isValid = Boolean(data.isValid);
-
-		return isValid;
-	} catch (error) {
-		console.error("Error fetching boolean:", error);
-		return false;
-	}
-}*/
-
 const form = document.querySelector("form");
 form.addEventListener("submit", async (event) => {
 	event.preventDefault();
@@ -42,4 +24,3 @@ form.addEventListener("submit", async (event) => {
 	
 	location.reload();
 });
-c

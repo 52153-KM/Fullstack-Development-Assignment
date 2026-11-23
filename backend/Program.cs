@@ -37,28 +37,20 @@ app.MapPost("/accounts", async (Account account, AccountsDb db) =>
     }
 });
 
-/*app.MapPost("/accounts/compare-email", async (AccountCheckRequest request, AccountsDb db) =>
+/app.MapPost("/accounts/login", async (Account account, AccountsDb db) =>
 {
-    //var existingAccount = await db.Accounts
-    //    .FirstOrDefaultAsync(a => a.Id == request.AccountId);
-
-    //if (existingAccount is null)
-    //{
-    //    return Results.NotFound("Account not found.");
-    //}
-
     var existingAccount = await db.Accounts
-        .FirstOrDefaultAsync(a => a.Email == request.Email);
+        .FirstOrDefaultAsync(a => a.account == request.account);
 
     if (existingAccount != null)
     {
-        return Results.BadRequest("This email matches a stored one.");
+        return Results.NotFound("Successfully logged in");
     }
-
-    return Results.Ok(new { IsAvailable = true });
-});*/
-
-
+    else
+    {
+        return Results.BadRequest("Account not found");
+    }
+});
 
 app.UseCors(MyAllowSpecificOrigins);
 app.Run();
