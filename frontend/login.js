@@ -14,7 +14,7 @@ form.addEventListener("submit", async (event) => {
 		password: formData.get("Password"),
 	}
 
-	const response = await fetch("https://localhost:7273/accounts", {
+	const response = await fetch("https://localhost:7273/login", {
 		method: "POST",
 		headers: {
 		"Content-Type": "application/json",

@@ -1,15 +1,15 @@
 {
   "version": 2,
-  "dgSpecHash": "WLHsusgpB5k=",
+  "dgSpecHash": "8pEEmca8Oas=",
   "success": true,
-  "projectFilePath": "C:\\Users\\web\\Documents\\GitHub\\Fullstack-Development-Assignment\\backend\\backend.csproj",
+  "projectFilePath": "C:\\Users\\Muller Family\\Documents\\GitHub\\Fullstack Development assignment\\backend\\backend.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\web\\.nuget\\packages\\microsoft.aspnetcore.diagnostics.entityframeworkcore\\10.0.14\\microsoft.aspnetcore.diagnostics.entityframeworkcore.10.0.14.nupkg.sha512",
-    "C:\\Users\\web\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.14\\microsoft.entityframeworkcore.10.0.14.nupkg.sha512",
-    "C:\\Users\\web\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.14\\microsoft.entityframeworkcore.abstractions.10.0.14.nupkg.sha512",
-    "C:\\Users\\web\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.14\\microsoft.entityframeworkcore.analyzers.10.0.14.nupkg.sha512",
-    "C:\\Users\\web\\.nuget\\packages\\microsoft.entityframeworkcore.inmemory\\10.0.14\\microsoft.entityframeworkcore.inmemory.10.0.14.nupkg.sha512",
-    "C:\\Users\\web\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\10.0.14\\microsoft.entityframeworkcore.relational.10.0.14.nupkg.sha512"
+    "C:\\Users\\Muller Family\\.nuget\\packages\\microsoft.aspnetcore.diagnostics.entityframeworkcore\\10.0.14\\microsoft.aspnetcore.diagnostics.entityframeworkcore.10.0.14.nupkg.sha512",
+    "C:\\Users\\Muller Family\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.14\\microsoft.entityframeworkcore.10.0.14.nupkg.sha512",
+    "C:\\Users\\Muller Family\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.14\\microsoft.entityframeworkcore.abstractions.10.0.14.nupkg.sha512",
+    "C:\\Users\\Muller Family\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.14\\microsoft.entityframeworkcore.analyzers.10.0.14.nupkg.sha512",
+    "C:\\Users\\Muller Family\\.nuget\\packages\\microsoft.entityframeworkcore.inmemory\\10.0.14\\microsoft.entityframeworkcore.inmemory.10.0.14.nupkg.sha512",
+    "C:\\Users\\Muller Family\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\10.0.14\\microsoft.entityframeworkcore.relational.10.0.14.nupkg.sha512"
   ],
   "logs": []
 }
