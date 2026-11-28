@@ -37,18 +37,20 @@ app.MapPost("/accounts", async (Account account, AccountsDb db) =>
     }
 });
 
-/app.MapPost("/accounts/login", async (Account account, AccountsDb db) =>
+app.MapPost("/accounts/login", async (Account account, AccountsDb db) =>
 {
     var existingAccount = await db.Accounts
-        .FirstOrDefaultAsync(a => a.account == request.account);
+        .FirstOrDefaultAsync(a => a.Email == account.Email && a.Password == account.Password);
 
     if (existingAccount != null)
     {
-        return Results.NotFound("Successfully logged in");
+        bool accountExists = true;
+        return Results.Ok(new { accountExists });
     }
     else
     {
-        return Results.BadRequest("Account not found");
+        bool accountExists = false;
+        return Results.BadRequest(new { accountExists });
     }
 });
 

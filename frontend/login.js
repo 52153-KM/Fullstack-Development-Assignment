@@ -14,7 +14,7 @@ form.addEventListener("submit", async (event) => {
 		password: formData.get("Password"),
 	}
 
-	const response = await fetch("https://localhost:7273/login", {
+	const response = await fetch("https://localhost:7273/accounts/login", {
 		method: "POST",
 		headers: {
 		"Content-Type": "application/json",
@@ -22,5 +22,16 @@ form.addEventListener("submit", async (event) => {
 		body: JSON.stringify(body),
 	});
 	
-	location.reload();
+	window.location.href = "index.html";
+	const logoutButton = document.getElementById("logOut");	
+
+	const data = await response.json();
+
+	if (data.accountExists) {
+		alert("Login successful!");
+		preventDefault();
+		logoutButton.hidden = false;
+	} else {
+		alert("Invalid email or password.");
+	}
 });

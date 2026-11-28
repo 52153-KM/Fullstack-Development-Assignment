@@ -18,6 +18,7 @@ C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\backend.AssemblyInfo.cs
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\backend.csproj.CoreCompileInputs.cache
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\backend.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\backend.sourcelink.json
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
@@ -27,98 +28,10 @@ C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\staticwebassets.development.json
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\swae.build.ex.cache
-C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\backend.csproj.Up2Date
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\backend.dll
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\refint\backend.dll
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\backend.pdb
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\backend.genruntimeconfig.cache
 C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\ref\backend.dll
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\appsettings.Development.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\appsettings.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.staticwebassets.endpoints.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.exe
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.deps.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.runtimeconfig.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.dll
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.pdb
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.InMemory.dll
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.csproj.AssemblyReference.cache
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\rpswa.dswa.cache.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.AssemblyInfoInputs.cache
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.AssemblyInfo.cs
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.csproj.CoreCompileInputs.cache
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.MvcApplicationPartsAssemblyInfo.cache
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.sourcelink.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\rjimswa.dswa.cache.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\scopedcss\bundle\backend.styles.css
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\staticwebassets.build.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\staticwebassets.build.json.cache
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\staticwebassets.development.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\staticwebassets.build.endpoints.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\swae.build.ex.cache
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.csproj.Up2Date
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.dll
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\refint\backend.dll
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.pdb
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.genruntimeconfig.cache
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\ref\backend.dll
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.csproj.AssemblyReference.cache
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\rpswa.dswa.cache.json
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.AssemblyInfoInputs.cache
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.AssemblyInfo.cs
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.csproj.CoreCompileInputs.cache
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.MvcApplicationPartsAssemblyInfo.cache
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.sourcelink.json
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.dll
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\refint\backend.dll
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.pdb
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\appsettings.Development.json
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\appsettings.json
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.staticwebassets.endpoints.json
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.exe
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.deps.json
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.runtimeconfig.json
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.dll
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.pdb
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.InMemory.dll
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\rjimswa.dswa.cache.json
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\scopedcss\bundle\backend.styles.css
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\staticwebassets.build.json
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\staticwebassets.build.json.cache
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\staticwebassets.development.json
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\staticwebassets.build.endpoints.json
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\swae.build.ex.cache
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.csproj.Up2Date
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\backend.genruntimeconfig.cache
-C:\Users\web\Desktop\Btech-client-side\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\ref\backend.dll
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.staticwebassets.runtime.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\bin\Debug\net10.0\backend.runtimeconfig.dev.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\scopedcss\scopedcss.cache
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\compressed\gkkko8qrx6-{0}-tchfgznwy8-tchfgznwy8.gz
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\compressed\x4xwq46rt5-{0}-oittaur0bl-oittaur0bl.gz
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\compressed\bwzjeu9t2p-{0}-v1vy2to33n-v1vy2to33n.gz
-C:\Users\web\Documents\GitHub\Fullstack-Development-Assignment\backend\obj\Debug\net10.0\compressed\04oakwgypu-{0}-ysew0n4kjn-ysew0n4kjn.gz
-C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\backend.sourcelink.json
+C:\Users\Muller Family\Documents\GitHub\Fullstack Development assignment\backend\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
