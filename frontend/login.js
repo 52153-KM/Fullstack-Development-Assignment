@@ -5,6 +5,9 @@ for (let i = 0; i < accountsJson.length; i++) {
 	const { email, password } = account;
 }
 
+const loginButton = document.getElementById("LogIn");
+loginButton.hidden = false;
+
 const form = document.querySelector("form");
 form.addEventListener("submit", async (event) => {
 	event.preventDefault();
@@ -22,15 +25,23 @@ form.addEventListener("submit", async (event) => {
 		body: JSON.stringify(body),
 	});
 	
-	window.location.href = "index.html";
-	const logoutButton = document.getElementById("logOut");	
+	//window.location.href = "index.html";
 
 	const data = await response.json();
 
 	if (data.accountExists) {
 		alert("Login successful!");
-		preventDefault();
+		const logoutButton = document.getElementById("LogOut");
+		const loginButton = document.getElementById("LogIn");
+		const createProductButton = document.getElementById("createProduct");
+
 		logoutButton.hidden = false;
+		loginButton.hidden = true;
+		createProductButton.hidden = false;
+
+		createProductButton.addEventListener("click", function() {
+			window.location.href = "products.html";
+		});
 	} else {
 		alert("Invalid email or password.");
 	}
