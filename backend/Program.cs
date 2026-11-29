@@ -54,5 +54,16 @@ app.MapPost("/accounts/login", async (Account account, AccountsDb db) =>
     }
 });
 
+app.MapGet("/products" , async (ProductsDb db) => {
+    var products = await db.Products.ToListAsync();
+    return Results.Ok(products);
+});
+
+app.MapPost("/products", async (Product product, ProductsDb db) =>
+{
+    db.Products.Add(product);
+    await db.SaveChangesAsync();
+    return Results.Created($"/products/{product.Id}", product);
+});
 app.UseCors(MyAllowSpecificOrigins);
 app.Run();

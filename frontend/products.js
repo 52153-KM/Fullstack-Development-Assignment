@@ -1,4 +1,4 @@
-const getResponse = await fetch("https://localhost:7034/products");
+const getResponse = await fetch("https://localhost:7273/products");
 const productsJson = await getResponse.json();
 const productsList = document.querySelector("ul[name='products_list']");
 for(let i = 0; i < productsJson.length; i++) {
@@ -20,7 +20,7 @@ form.addEventListener("submit", async (e) => {
         price: parseFloat(formData.get("Price")),
     }
 
-    await fetch("https://localhost:7034/products", {
+    await fetch("https://localhost:7273/products", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
